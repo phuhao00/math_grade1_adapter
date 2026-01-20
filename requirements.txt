@@ -1,0 +1,21 @@
+# Python 依赖包
+# 针对 Apple Silicon Mac (M1/M2/M3/M4/M5) 优化
+
+# PyTorch - Apple Silicon 版本
+torch>=2.0.0
+
+# Transformers 库
+transformers>=4.36.0
+
+# PEFT - 参数高效微调（LoRA）
+peft>=0.7.0
+
+# 数据处理
+datasets>=2.14.0
+
+# 加速库
+accelerate>=0.25.0
+
+# 其他工具
+sentencepiece>=0.1.99
+protobuf>=3.20.0
